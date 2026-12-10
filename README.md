@@ -1,6 +1,6 @@
 # Recipe Notebook
 
-A personal recipe notebook at https://recipes.reason.place/, using Cormorant Garamond, Source Serif 4, and Source Sans 3. Recipes are reading pages with grouped ingredients, a numbered method, and kitchen notes. The layout stacks on mobile and uses two columns on wider screens. Timers and ingredient checkboxes have been removed.
+A personal recipe notebook at https://recipes.reason.place/, using Inter with a warm neutral, content-first design. Recipes are reading pages with grouped ingredients, a numbered method, and kitchen notes. The layout stacks on mobile; the catalogue uses responsive cards, and recipe pages use two columns on wider screens. Timers and ingredient checkboxes have been removed.
 
 ## Quick Start
 
