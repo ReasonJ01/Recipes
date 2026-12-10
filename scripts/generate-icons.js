@@ -9,7 +9,7 @@ if (!fs.existsSync(iconsDir)) {
   fs.mkdirSync(iconsDir, { recursive: true });
 }
 
-const color = { r: 193, g: 127, b: 89 }; // --color-accent
+const color = { r: 0, g: 117, b: 222 }; // --color-accent
 
 sizes.forEach((size) => {
   const png = new PNG({ width: size, height: size });

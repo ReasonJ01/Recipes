@@ -5,7 +5,7 @@
 
 /* Match site background to prevent white flash during transition */
 ::view-transition-group(root) {
-  background: var(--color-bg, #faf8f5);
+  background: var(--color-bg, #f6f5f4);
 }
 
 @media (prefers-reduced-motion: reduce) {

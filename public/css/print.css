@@ -7,8 +7,9 @@
   .recipe-header { display: block; padding: 0 0 1.5rem; }
   .recipe-title { font-size: 28pt; max-width: none; }
   .recipe-meta { margin-top: .75rem; gap: 1rem 2rem; }
+  .recipe-meta div { padding: 0; border: 0; background: none; }
   .recipe-body { display: block; padding-top: 1rem; }
-  .recipe-section--ingredients { border: 0; padding: 0; }
+  .recipe-section--ingredients { border: 0; padding: 0; background: none; }
   .recipe-method { margin-top: 1.5rem; }
   .recipe-section__title { font-size: 18pt; break-after: avoid; }
   .ingredient-group__title { break-after: avoid; }
